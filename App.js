@@ -1,5 +1,14 @@
+import React from "react";
+import ReactDOM from "react-dom/client";
+import Header from "./components/Header";
+import Body from "./components/Body";
 
-const heading = React.createElement("h1",{},"hello")
+const AppLayout = () =>(
+    <div>
+      <Header/>
+      <Body/>
+    </div>
+)
 const root = ReactDOM.createRoot(document.getElementById("root"))
 
-root.render(heading);
+root.render(<AppLayout/>);
